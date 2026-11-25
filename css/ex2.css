@@ -1,0 +1,109 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+:root {
+    --fosc: #1f2a36;
+    --blau: #2b4c7e;
+    --groc: #f4d35e;
+    --fons: #eef1f5;
+}
+
+body {
+    margin: 0;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fons);
+    color: var(--fosc);
+    color: white;
+    text-align: center;
+}
+
+.pagina>* {
+    padding: 16px;
+    border-radius: 6px;
+}
+
+.pagina {
+    display: grid;
+    gap: 16px;
+    max-width: 1000px;
+    padding: 16px;
+    margin: 0 auto;
+}
+
+.cap {
+    background-color: var(--blau);
+}
+
+.menu {
+    background-color: var(--fosc);
+}
+
+.menu ul {
+    display: flex;
+    gap: 40px;
+}
+
+.menu a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contingut {
+    color: var(--fosc);
+}
+
+.ft {
+    background-color: var(--fosc);
+}
+
+.cap {
+    grid-area: cap;
+}
+
+.menu {
+    grid-area: menu;
+}
+
+.ft {
+    grid-area: footer;
+}
+
+.contingut {
+    grid-area: contingut;
+}
+
+.pagina {
+    grid-template-areas:
+        "cap"
+        "menu"
+        "contingut"
+        "footer"
+    ;
+
+}
+
+@media (min-width: 768px) {
+    .pagina {
+        grid-template-columns: 220px auto;
+        grid-template-areas:
+            "cap cap"
+            "menu contingut"
+            "menu footer"
+        ;
+    }
+
+    .menu ul {
+        display: inherit;
+    }
+}

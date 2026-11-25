@@ -1,0 +1,116 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+:root {
+    --fosc: #1f2a36;
+    --blau: #2b4c7e;
+    --taronja: #f49a5e;
+    --fons: #eef1f5;
+    --verd: #86d01d;
+    --blau-cel: #99d4d3;
+}
+
+
+body {
+    margin: 0;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fons);
+    margin: 0 auto;
+    color: var(--fosc);
+    text-align: center;
+}
+
+.logo {
+    background-color: var(--blau);
+    color: white;
+}
+
+.cap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.logo {
+    margin: 0px;
+}
+
+.menu {
+    background-color: var(--fosc);
+    color: white;
+}
+
+.menu ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu a{
+    color:white;
+    font-weight: bold;
+   text-decoration: none;
+}
+
+.titol {
+    background-color: var(--verd);
+}
+
+.srv p {
+    background-color: var(--blau-cel);
+    padding: 16px; 
+    border-radius: 6px;
+}
+
+.acc {
+    background-color: var(--taronja);
+}
+
+.ft {
+    background-color: var(--fosc);
+    color: white;
+}
+
+.cap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.pagina > * {
+    border-radius: 6px;
+    padding: 5px;
+}
+
+.cap > * {
+    border-radius: 6px;
+    padding: 5px;
+}
+
+.pagina {
+    display: grid;
+    gap: 16px;
+    max-width: 1100px;
+    padding: 16px;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px){
+    .srv {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}

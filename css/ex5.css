@@ -1,0 +1,71 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+:root {
+    --fosc: #1f2a36;
+    --blau: #2b4c7e;
+    --taronja: #f49a5e;
+    --fons: #eef1f5;
+    --verd: #86d01d;
+    --blau-cel: #99d4d3;
+    --groc: #f4d35e;
+}
+
+
+body {
+    margin: 0;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fons);
+    color: var(--fosc);
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+.pagina>* {
+    border-radius: 6px;
+    padding: 5px;
+}
+
+.pagina {
+    display: grid;
+    gap: 3px;
+    max-width: 1100px;
+    padding: 10px;
+    margin: 0 auto;
+}
+
+.contingut *{
+    border-radius: 6px;
+}
+
+.cap {
+    color: white;
+    background-color: var(--blau);
+}
+
+.foto{
+    background-color: var(--verd);
+}
+
+.desc {
+    background-color: var(--groc);
+}
+
+.relac {
+    background-color: var(--blau-cel);
+}
+
+.ft {
+    color: white;
+    background-color: var(--fosc);
+}
