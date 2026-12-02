@@ -1,0 +1,125 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+:root {
+    --fosc: #1f2a36;
+    --blau: #2b4c7e;
+    --groc: #f4d35e;
+    --fons: #eef1f5;
+}
+
+body {
+    margin: 0;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fons);
+    color: var(--fosc);
+    text-align: center;
+}
+
+.pagina {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "cap"
+        "menu"
+        "contingut"
+        "lateral"
+        "ft";
+    gap: 10px;
+    max-width: 1100px;
+    padding: 16px;
+    margin: 0 auto;
+}
+
+.pagina>* {
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.pagina p,
+.pagina h1 {
+    margin: 0;
+}
+
+.cap {
+    grid-area: cap;
+    background-color: var(--blau);
+    color: white;
+}
+
+.menu {
+    grid-area: menu;
+    background-color: var(--fosc);
+    color: white;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contingut {
+    grid-area: contingut;
+    background-color: white;
+    min-height: 200px;
+}
+
+.lateral {
+    grid-area: lateral;
+    background-color: var(--groc);
+    min-height: 100px;
+}
+
+.ft {
+    grid-area: ft;
+    background-color: var(--fosc);
+    color: white;
+}
+
+@media (min-width: 768px) {
+    .pagina {
+        grid-template-columns: 1fr 200px;
+        grid-template-areas:
+            "cap cap"
+            "menu menu"
+            "contingut lateral"
+            "ft ft";
+    }
+}
+
+@media (min-width: 992px) {
+    .pagina {
+        grid-template-columns: 150px 1fr 200px;
+        grid-template-areas:
+            "cap cap cap"
+            "menu contingut lateral"
+            "ft ft ft";
+    }
+
+    .menu ul {
+        flex-direction: column;
+        justify-content: center;
+        height: 100%;
+        gap: 10px;
+    }
+}

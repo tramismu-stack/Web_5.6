@@ -19,7 +19,6 @@ html {
     --groc: #f4d35e;
 }
 
-
 body {
     margin: 0;
     font-size: 1.6rem;
@@ -27,8 +26,15 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: var(--fons);
     color: var(--fosc);
-    color: rgb(0, 0, 0);
     text-align: center;
+}
+
+.pagina {
+    display: grid;
+    gap: 16px;
+    max-width: 1100px;
+    padding: 16px;
+    margin: 0 auto;
 }
 
 .pagina>* {
@@ -36,25 +42,45 @@ body {
     padding: 5px;
 }
 
-.pagina {
-    display: grid;
-    gap: 3px;
-    max-width: 1100px;
-    padding: 10px;
-    margin: 0 auto;
-}
-
-.contingut * {
-    border-radius: 6px;
-}
-
 .cap {
     color: white;
     background-color: var(--blau);
 }
 
+.contingut {
+    display: grid;
+    gap: 16px;
+    padding: 0;
+}
+
+.contingut>* {
+    border-radius: 6px;
+    padding: 16px;
+    margin: 0;
+}
+
 .foto {
     background-color: var(--verd);
+    min-height: 200px;
+}
+
+.dreta {
+    display: grid;
+    gap: 16px;
+    padding: 0;
+}
+
+.ct {
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.ct p {
+    margin: 0;
+}
+
+.info {
+    background-color: white;
 }
 
 .desc {
@@ -62,10 +88,37 @@ body {
 }
 
 .relac {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 0;
+}
+
+.prod {
     background-color: var(--blau-cel);
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.prod p {
+    margin: 0;
 }
 
 .ft {
     color: white;
     background-color: var(--fosc);
+}
+
+@media (min-width: 768px) {
+    .contingut {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .dreta {
+        grid-template-rows: auto 1fr;
+    }
+
+    .relac {
+        grid-template-columns: repeat(4, 1fr);
+    }
 }
